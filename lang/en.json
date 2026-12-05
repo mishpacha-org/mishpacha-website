@@ -316,15 +316,15 @@
       {
         "id": "shalev-shapiro",
         "name": "Shalev Shapiro",
-        "role": "CEO, Mishpacha Association",
-        "teaser": "An entrepreneur and technologist who runs day-to-day operations and leads the development of new projects and systems.",
+        "role": "Head of Technology, Mishpacha Association",
+        "teaser": "An entrepreneur and technologist who leads the development of the organization's systems and technology projects.",
         "image": "assets/img/people/shalev-shapiro.webp"
       },
       {
         "id": "ron-yosef",
         "name": "Ron Yosef",
-        "role": "VP and Head of Projects",
-        "teaser": "A social activist in technology and community, who leads the organization's technology work and its government relations.",
+        "role": "Acting CEO, Mishpacha Association",
+        "teaser": "A social activist in technology and community, who leads the organization's government relations and the development of projects that create long-term infrastructure and support for orphans.",
         "image": "assets/img/people/ron-yosef.webp"
       },
       {
